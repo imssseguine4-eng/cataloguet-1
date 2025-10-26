@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Le Hub des Prospectus</title>
+    <meta name="description" content="Établissez une connexion avec l'équipe du Hub des Prospectus. Envoyez vos requêtes, rapports de bugs ou transmissions de données.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">&lt;Le_Hub_des_Prospectus/&gt;</a>
+            </div>
+            <nav class="main-navigation">
+                <ul>
+                    <li><a href="index.html">//accueil</a></li>
+                    <li><a href="offers.html">//offres</a></li>
+                    <li><a href="about.html">//a_propos</a></li>
+                    <li><a href="contact.html" class="active">//contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <main class="main-content">
+            <div class="page-container">
+                <header class="page-header">
+                    <h1>[OUVRIR_CANAL_DE_COMMUNICATION]</h1>
+                </header>
+                
+                <section class="page-content">
+                    <p>Vos retours sont des données précieuses pour l'amélioration continue de notre système. Si vous avez une requête, une suggestion d'optimisation ou si vous avez détecté une anomalie, utilisez le formulaire ci-dessous pour transmettre votre message à notre centre de commande.</p>
+                    <p>Nous analysons toutes les transmissions entrantes et nous nous efforçons de répondre de manière efficace. Merci de votre contribution au réseau du Hub des Prospectus.</p>
+                    
+                    <form action="#" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">&gt; Votre identifiant</label>
+                            <input type="text" id="name" name="name" required placeholder="Ex: Agent_Smith">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">&gt; Votre adresse de communication (email)</label>
+                            <input type="email" id="email" name="email" required placeholder="Ex: agent.smith@matrix.net">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">&gt; Sujet de la transmission</label>
+                            <input type="text" id="subject" name="subject" required placeholder="Ex: Requête, Rapport de bug, Suggestion">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">&gt; Contenu du message</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Entrez votre message ici..."></textarea>
+                        </div>
+                        <button type="submit">Transmettre &gt;</button>
+                    </form>
+
+                    <p style="margin-top: 2rem;"><strong>AVERTISSEMENT:</strong> Nous sommes une interface d'analyse de données. Pour les requêtes concernant des produits ou des offres spécifiques, veuillez contacter directement le fournisseur de services (par exemple, <a href="https://cataloguethisweek.com/au/coles-catalogue-this-week/">Coles</a>, <a href="https://cataloguethisweek.com/de/aldi-prospekt-nachste-woche-blattern/">ALDI</a>, etc.). Nous ne traitons pas les transactions de vente au détail.</p>
+                </section>
+            </div>
+        </main>
+
+        <aside class="sidebar">
+            <div class="widget">
+                <h3 class="widget-title">//Navigation rapide</h3>
+                <ul class="widget-list">
+                    <li><a href="index.html">Retour à //accueil</a></li>
+                    <li><a href="offers.html">Consulter les //offres</a></li>
+                    <li><a href="about.html">Lire //a_propos</a></li>
+                </ul>
+            </div>
+             <div class="widget-promo">
+                <h4>[ACCÈS_DIRECT_SOURCE]</h4>
+                <p>Pour un accès non filtré au flux de données global, connectez-vous au serveur maître de notre partenaire, <a href="https://cataloguethisweek.com/">cataloguethisweek.com</a>. Tous les prospectus, toutes les régions, en temps réel.</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-links">
+                <a href="index.html">//accueil</a>
+                <a href="offers.html">//offres</a>
+                <a href="about.html">//a_propos</a>
+                <a href="contact.html">//contact</a>
+            </div>
+            <div class="copyright">
+                &copy; 2024 cataloguethisweek.com – Tous droits réservés. Connexion sécurisée.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
